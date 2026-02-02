@@ -55,10 +55,8 @@ const EmployeeCard = ({
           <input
             type="checkbox"
             checked={isSelected}
-            onChange={(e) => {
-              e.stopPropagation(); // ✅ prevent card click
-              onSelect(id);
-            }}
+            onClick={(e) => e.stopPropagation()}
+            onChange={() => onSelect(id)}
             className="w-4 h-4 text-blue-600 border-gray-300 rounded"
           />
           Select for bulk delete
